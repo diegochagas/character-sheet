@@ -1,6 +1,6 @@
 'use client';
 
-import React, { useState } from 'react';
+import { useState } from 'react';
 import PropTypes from 'prop-types';
 
 // import { Container } from './styles';
@@ -13,7 +13,7 @@ import {
 import Select from '../../../components/Select';
 import TextArea from '../../../components/TextArea';
 
-function Advantages({ totalAdvantages, setTotalAdvantages }) {
+function Advantages({ setTotalAdvantages }) {
   const [uniqueAdvantages, setUniqueAdvantages] = useState(
     races.map(race => race.label).sort()
   );

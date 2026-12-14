@@ -1,8 +1,9 @@
 'use client';
 
-import React, { useState } from 'react';
+import { useState } from 'react';
 import { useServerInsertedHTML } from 'next/navigation';
 import { ServerStyleSheet, StyleSheetManager } from 'styled-components';
+import PropTypes from 'prop-types';
 
 // Next.js's official pattern for styled-components under the App Router:
 // https://nextjs.org/docs/app/guides/css-in-js
@@ -25,3 +26,7 @@ export default function StyledComponentsRegistry({ children }) {
     </StyleSheetManager>
   );
 }
+
+StyledComponentsRegistry.propTypes = {
+  children: PropTypes.node.isRequired,
+};

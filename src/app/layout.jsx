@@ -1,5 +1,6 @@
-import React from 'react';
 import 'bootstrap/dist/css/bootstrap.css';
+
+import PropTypes from 'prop-types';
 
 import StyledComponentsRegistry from '../lib/StyledComponentsRegistry';
 import Navbar from '../components/Navbar';
@@ -42,3 +43,7 @@ export default function RootLayout({ children }) {
     </html>
   );
 }
+
+RootLayout.propTypes = {
+  children: PropTypes.node.isRequired,
+};
