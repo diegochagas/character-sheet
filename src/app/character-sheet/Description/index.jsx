@@ -1,4 +1,3 @@
-import React from 'react';
 
 // import { Container } from './styles';
 
@@ -11,7 +10,6 @@ export default function Description() {
           className="form-control"
           name="historia"
           rows="6"
-          ng-model="historia"
           required
         />
         {/* <span ng-show="ficha.historia.$touched && ficha.historia.$error.required" className="form-control alert-danger">Campo obrigatório</span> */}
